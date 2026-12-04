@@ -632,7 +632,7 @@
         "uuid": "780ad8c4-8502-443f-8180-96e9a3dbe56e"
       }
     ],
-    "used_designators": "R1,J1-5,MOTOR_B1,drv1,#PWR1-16,C1-4,MOTOR_A1,A1,U1",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
