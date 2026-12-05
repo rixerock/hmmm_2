@@ -753,6 +753,14 @@
     "meta": {
       "version": 1
     },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -765,7 +773,7 @@
         "uuid": "780ad8c4-8502-443f-8180-96e9a3dbe56e"
       }
     ],
-    "used_designators": "motor_control1-2,#FLG1-2,#PWR21,drv1-2",
+    "used_designators": "#PWR21-29,J3-6,#FLG1-2",
     "variants": []
   },
   "sheets": [
