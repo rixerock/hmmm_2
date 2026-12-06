@@ -4086,6 +4086,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "pridat po tom co sa spytas na bendersi:\nswitch pre mcu z napajania aby si dokazal debugovat \nalebo bluethoot modul na napajanie iba na 3.3v \n"
+		(exclude_from_sim no)
+		(at 102.87 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0b47eab2-b8e4-4c26-9979-25414c445e22")
+	)
 	(junction
 		(at 50.8 26.67)
 		(diameter 0)
@@ -4099,13 +4109,7 @@
 		(uuid "737146ca-c2dd-42b0-8999-9884ad0930b8")
 	)
 	(junction
-		(at 90.17 25.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "77bc4707-801e-4823-96f0-1a6a4cef0e69")
-	)
-	(junction
-		(at 92.71 27.94)
+		(at 85.09 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "92355a7b-e49e-432e-8a8a-28430e67dbe1")
@@ -4266,6 +4270,16 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 25.4) (xy 90.17 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2034ced6-ff02-4504-9e92-af671ccf8e6f")
+	)
+	(wire
+		(pts
 			(xy 80.01 57.15) (xy 82.55 57.15)
 		)
 		(stroke
@@ -4363,16 +4377,6 @@
 			(type default)
 		)
 		(uuid "2d4785fe-7fb6-4e5b-a787-a448b954457b")
-	)
-	(wire
-		(pts
-			(xy 88.9 25.4) (xy 90.17 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f9a8de9-3ba9-4242-b5f1-3bfd0b180b04")
 	)
 	(wire
 		(pts
@@ -4696,17 +4700,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 20.32) (xy 90.17 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7367880f-1c39-43d7-a709-b08dc22ab88b")
-	)
-	(wire
-		(pts
-			(xy 92.71 27.94) (xy 99.06 27.94)
+			(xy 85.09 27.94) (xy 104.14 27.94)
 		)
 		(stroke
 			(width 0)
@@ -4746,7 +4740,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 27.94) (xy 99.06 34.29)
+			(xy 104.14 27.94) (xy 104.14 34.29)
 		)
 		(stroke
 			(width 0)
@@ -4856,7 +4850,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 27.94) (xy 92.71 27.94)
+			(xy 81.28 27.94) (xy 85.09 27.94)
 		)
 		(stroke
 			(width 0)
@@ -4936,7 +4930,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 19.05) (xy 99.06 25.4)
+			(xy 104.14 19.05) (xy 104.14 25.4)
 		)
 		(stroke
 			(width 0)
@@ -5236,6 +5230,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 25.4) (xy 104.14 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e86c9a01-630f-4d43-88a9-1d466ed394ae")
+	)
+	(wire
+		(pts
 			(xy 50.8 36.83) (xy 50.8 31.75)
 		)
 		(stroke
@@ -5243,16 +5247,6 @@
 			(type default)
 		)
 		(uuid "e8fa0632-167f-439b-968b-7c6965c4613f")
-	)
-	(wire
-		(pts
-			(xy 90.17 25.4) (xy 99.06 25.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eaf3850c-8d97-4f5e-a895-5a542d69a333")
 	)
 	(wire
 		(pts
@@ -5396,7 +5390,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 20.32) (xy 92.71 27.94)
+			(xy 85.09 20.32) (xy 85.09 27.94)
 		)
 		(stroke
 			(width 0)
@@ -6702,7 +6696,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 92.71 20.32 0)
+		(at 85.09 20.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6713,7 +6707,7 @@
 		(fields_autoplaced yes)
 		(uuid "2f299ef5-041b-49eb-bab8-8e3395cb9ea1")
 		(property "Reference" "#FLG02"
-			(at 92.71 18.415 0)
+			(at 85.09 18.415 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6724,7 +6718,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 92.71 15.24 0)
+			(at 85.09 15.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6735,7 +6729,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 92.71 20.32 0)
+			(at 85.09 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6746,7 +6740,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 20.32 0)
+			(at 85.09 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6757,7 +6751,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 92.71 20.32 0)
+			(at 85.09 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6811,7 +6805,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TS-1187A-B-A-B:SW_TS-1187A-B-A-B"
 			(at 120.65 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -8046,7 +8040,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 99.06 19.05 0)
+		(at 104.14 19.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8057,7 +8051,7 @@
 		(fields_autoplaced yes)
 		(uuid "917ab0dc-44cc-4156-8ecb-9e9003012879")
 		(property "Reference" "#PWR012"
-			(at 99.06 22.86 0)
+			(at 104.14 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8068,7 +8062,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 99.06 13.97 0)
+			(at 104.14 13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8078,7 +8072,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 99.06 19.05 0)
+			(at 104.14 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8089,7 +8083,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 19.05 0)
+			(at 104.14 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8100,7 +8094,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 99.06 19.05 0)
+			(at 104.14 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9221,8 +9215,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 90.17 20.32 0)
+		(lib_id "Switch:SW_Push")
+		(at 95.25 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9230,10 +9224,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "c79fe45e-aaa3-4915-a427-7a50c2293f1a")
-		(property "Reference" "#FLG01"
-			(at 90.17 18.415 0)
-			(hide yes)
+		(fields_autoplaced yes)
+		(uuid "c4f68cb8-aa75-43db-a755-d84acc5319c5")
+		(property "Reference" "SW4"
+			(at 95.25 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9242,8 +9236,8 @@
 				)
 			)
 		)
-		(property "Value" "PWR_FLAG"
-			(at 90.17 16.51 0)
+		(property "Value" "PWRSW"
+			(at 95.25 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9253,7 +9247,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 90.17 20.32 0)
+			(at 95.25 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9264,7 +9258,87 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 20.32 0)
+			(at 95.25 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 95.25 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b8e5d34d-cc17-47dc-a8ee-695b20048860")
+		)
+		(pin "1"
+			(uuid "970d0afb-b8de-4c1e-b305-91da32e0335b")
+		)
+		(instances
+			(project "hmmmmam"
+				(path "/780ad8c4-8502-443f-8180-96e9a3dbe56e"
+					(reference "SW4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 82.55 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c79fe45e-aaa3-4915-a427-7a50c2293f1a")
+		(property "Reference" "#FLG01"
+			(at 82.55 18.415 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 82.55 16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 82.55 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9275,7 +9349,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 90.17 20.32 0)
+			(at 82.55 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9613,7 +9687,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 83.82 25.4 0)
+		(at 76.2 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9624,7 +9698,7 @@
 		(fields_autoplaced yes)
 		(uuid "d69af036-fd88-49de-bc57-ce48c9df64a9")
 		(property "Reference" "J2"
-			(at 84.455 20.32 0)
+			(at 76.835 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9634,7 +9708,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Pin"
-			(at 84.455 22.86 0)
+			(at 76.835 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9644,7 +9718,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_NV_B02P-NV_1x02_P5.00mm_Vertical"
-			(at 83.82 25.4 0)
+			(at 76.2 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9655,7 +9729,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 25.4 0)
+			(at 76.2 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9666,7 +9740,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 83.82 25.4 0)
+			(at 76.2 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10043,7 +10117,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TS-1187A-B-A-B:SW_TS-1187A-B-A-B"
 			(at 120.65 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -10331,7 +10405,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 99.06 34.29 0)
+		(at 104.14 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10342,7 +10416,7 @@
 		(fields_autoplaced yes)
 		(uuid "faafd769-5064-4a03-8cfc-5222822b9f19")
 		(property "Reference" "#PWR013"
-			(at 99.06 40.64 0)
+			(at 104.14 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10353,7 +10427,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 99.06 38.1 0)
+			(at 104.14 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10363,7 +10437,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 99.06 34.29 0)
+			(at 104.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10374,7 +10448,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 34.29 0)
+			(at 104.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10385,7 +10459,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 99.06 34.29 0)
+			(at 104.14 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
